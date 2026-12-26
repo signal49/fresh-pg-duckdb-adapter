@@ -1,0 +1,12 @@
+{
+  "$schema": "https://raw.githubusercontent.com/sinelaw/fresh/main/crates/fresh-editor/plugins/schemas/package.schema.json",
+  "name": "pg-duckdb-adapter",
+  "version": "0.5.1",
+  "description": "PostgreSQL and DuckDB query runner, database navigator, output formatter/exporter, IntelliSense, and syntax highlighter for Fresh",
+  "type": "plugin",
+  "author": "Diro",
+  "license": "MIT",
+  "fresh": {
+    "main": "pg_duckdb_adapter.ts"
+  }
+}
